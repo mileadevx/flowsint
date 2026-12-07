@@ -133,7 +133,7 @@
     "graphology-types": "^0.24.8",
     "husky": "^9.1.7",
     "monaco-editor": "^0.55.1",
-    "postcss": "^8.4.35",
+    "postcss": "^8.5.23",
     "prettier": "^3.3.2",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
