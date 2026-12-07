@@ -23,7 +23,7 @@ dependencies = [
     "sse-starlette>=1.8,<2.0",
     "alembic==1.13.0",
     "phonenumbers>=9.0.8,<10.0.0",
-    "python-multipart>=0.0.20,<0.0.21",
+    "python-multipart>=0.0.31,<0.0.32",
     "docker>=7.1.0,<8.0.0",
     "pytest>=8.4.2,<9.0.0",
     "cryptography>=45.0.7,<46.0.0",
