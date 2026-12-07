@@ -23,7 +23,7 @@ dependencies = [
     "recontrack",
     "reconcrawl",
     "reconspread",
-    "dnspython>=2.4,<3.0",
+    "dnspython>=2.9.2,<3.0",
 ]
 
 [dependency-groups]
