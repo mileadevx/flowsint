@@ -12,7 +12,7 @@ concurrency:
 jobs:
   build-frontend:
     name: Build Frontend
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     environment: production
     permissions:
       contents: read
@@ -85,7 +85,7 @@ jobs:
 
   build-backend:
     name: Build Backend
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     environment: production
     permissions:
       contents: read
@@ -159,7 +159,7 @@ jobs:
 
   security-summary:
     name: Security Summary
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     needs: [build-frontend, build-backend]
     if: always()
     steps:
